@@ -90,5 +90,4 @@ There are two types of parsers:
 Links parser returns a list of chapters, see one of the two examples.
 
 ### Text Parser ###
-Mostly 
-
+Mostly just extracts text.
