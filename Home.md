@@ -9,6 +9,9 @@ I specifically wrote this tool to create Epubs for offline reading. As of now, I
 3. Royal Road
 4. Python documentation
 
+## Installation ##
+  - Firefox: https://addons.mozilla.org/en-US/firefox/addon/epublifier/
+  - Chrome: https://chrome.google.com/webstore/detail/epublifier/eopjnahefjhnhfanplcjpbbdkpbagikk
 
 ## Example Usage ##
 
@@ -32,11 +35,6 @@ I specifically wrote this tool to create Epubs for offline reading. As of now, I
 - Configurable parsers for list of links or webapps.
 
 ## How to Use ##
-- Install the extension
-  - Firefox: https://addons.mozilla.org/en-US/firefox/addon/epublifier/
-  - Chrome: https://chrome.google.com/webstore/detail/epublifier/eopjnahefjhnhfanplcjpbbdkpbagikk
-- Navigate to a supported site
-  - Example: `https://www.novelupdates.com/series/<series>`
 
 ### Novel Update ###
 - 🛈 (*For novelupdates*) Click on the ☰ menu button (Show all chapters) above the chapter list
