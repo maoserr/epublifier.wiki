@@ -9,6 +9,18 @@ I specifically wrote this tool to create Epubs for offline reading. As of now, I
 3. Royal Road
 4. Python documentation
 
+
+## Example Usage ##
+
+### Extracting list of pages
+![List of pages](https://github.com/maoserr/epublifier/blob/develop/docs/nu.gif)
+
+### Tranversing Webapp through next button
+![Traverse](https://github.com/maoserr/epublifier/blob/develop/docs/wuxiaworld.gif)
+
+### Extracting other documentation
+![DOcumentation](https://github.com/maoserr/epublifier/blob/develop/docs/fastapi.gif)
+
 ## Features ##
 - Support novels with many chapters (tested up to 300 chapters)
 - Downloads and embeds images
