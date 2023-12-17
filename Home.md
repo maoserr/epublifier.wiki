@@ -71,7 +71,7 @@ If a website has a list of links that can be defined user query selectors and re
 - Click `Parse`, if all is well, the parsed column should turn from circle to checkmark
 - Click `Epub` to generate the ePub as a download
 
-### Customer webapps ###
+### Custom webapps ###
 If a webapp has a `Next` button, you can try the Add page parser
 - Click Epublifier's icon on your browser's extension bar, which will open a popup. It will say "No parser available"
 - Select Parse as `app`
