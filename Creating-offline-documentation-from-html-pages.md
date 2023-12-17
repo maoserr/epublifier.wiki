@@ -1,0 +1,1 @@
+Common use case other than making novel available offline is to have references available offline in places with no internet. You can use something like SumatraPDF to read ePubs locally.
