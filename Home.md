@@ -73,12 +73,14 @@ If a website has a list of links that can be defined user query selectors and re
 
 ### Custom webapps ###
 If a webapp has a `Next` button, you can try the Add page parser
+- Start from the first chapter/page of the book
 - Click Epublifier's icon on your browser's extension bar, which will open a popup. It will say "No parser available"
 - Select Parse as `app`
 - Open the `Add Page Parser` tab
 - Click the search button next the `Next Element` textbox, and select the next button, it should highlight red
 - Click the search button next to the `Title Element` textbox, and select the title text, or leave it blank and have the parser try to auto detect
 - Click `Add This Page` button until you reach the end
+> > Note: You DO NOT need to click the "Parse" button for webapps, the "Add Page" parser does the parsing automatically.
 - Select a list of chaps with the check box or shift-click
 - Click `Epub` to generate the ePub as a download
 
